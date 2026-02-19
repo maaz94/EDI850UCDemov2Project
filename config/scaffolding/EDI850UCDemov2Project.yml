@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: EDI850UCDemov2Project
+  gitServerName: maaz_git
+  gitUrl: https://github.com/maaz94
+  gitUsername: maaz94
+  gitBranch: main
