@@ -7,3 +7,8 @@ packages:
   gitUrl: https://github.com/maaz94
   gitUsername: maaz94
   gitBranch: main
+- name: SupplyChainBackend
+  gitServerName: maaz_git
+  gitUrl: https://github.com/maaz94
+  gitUsername: maaz94
+  gitBranch: master
